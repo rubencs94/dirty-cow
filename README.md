@@ -64,7 +64,7 @@ This type of exploitation is typical in advanced security audits and Red Team en
 1. Use the following command to download the `dirty.c` file from the repository provided by the academy:
 
     ```bash
-    wget https://raw.githubusercontent.com/breatheco-de/kernel-exploit-dirtycow-project/main/assets/dirty.c
+    wget https://raw.githubusercontent.com/breatheco-de/kernel-exploit-dirtycow-project/refs/heads/main/assets/dirty.c
     ```
 
 2. Once the file is downloaded, compile it with gcc:

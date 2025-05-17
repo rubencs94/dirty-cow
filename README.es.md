@@ -64,7 +64,7 @@ Este tipo de explotación es típica en auditorías de seguridad avanzada y en e
 1. Utiliza el siguiente comando para descargar el archivo `dirty.c` desde el repositorio proporcionado por la academia:
 
     ```bash
-    wget https://raw.githubusercontent.com/breatheco-de/kernel-exploit-dirtycow-project/main/assets/dirty.c
+    wget https://raw.githubusercontent.com/breatheco-de/kernel-exploit-dirtycow-project/refs/heads/main/assets/dirty.c
     ```
 
 2. Una vez descargado el archivo, compílalo con gcc:
