@@ -32,7 +32,7 @@ This type of exploitation is typical in advanced security audits and Red Team en
 
 ### Requirements
 
-* [Vulnerable Ubuntu machine with kernel `4.4.0-21-generic` (or similar, unpatched)]()
+* [Vulnerable Ubuntu machine with kernel `4.4.0-21-generic` (or similar, unpatched)](https://storage.cloud.google.com/cybersecurity-machines/dirty-cow-lab.ova)
 * Access as a non-privileged user to the vulnerable machine (`student:password123`)
 
 
@@ -56,7 +56,7 @@ This type of exploitation is typical in advanced security audits and Red Team en
     ```
 2. Note the version and research how to exploit that vulnerability using databases like Exploit-DB, GitHub, or searchsploit from Kali. 
     
-    > HELP: For this exercise, **we provide you with a functional and documented exploit that you can [download]()**.
+    > HELP: For this exercise, **we provide you with a functional and documented exploit that you can [download](https://raw.githubusercontent.com/breatheco-de/kernel-exploit-dirtycow-project/refs/heads/main/assets/dirty.c)**.
 
 
 ### Step 2: Download the exploit

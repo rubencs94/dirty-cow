@@ -32,7 +32,7 @@ Este tipo de explotación es típica en auditorías de seguridad avanzada y en e
 
 ### Requisitos
 
-* [Máquina Ubuntu vulnerable con kernel `4.4.0-21-generic` (o similar sin parchear)]()
+* [Máquina Ubuntu vulnerable con kernel `4.4.0-21-generic` (o similar sin parchear)](https://storage.cloud.google.com/cybersecurity-machines/dirty-cow-lab.ova)
 * Acceso como usuario no privilegiado a la maquina vulnerable (`student:password123`)
 
 
@@ -56,7 +56,7 @@ Este tipo de explotación es típica en auditorías de seguridad avanzada y en e
     ```
 2. Anota la version e investiga cómo explotar esa vulnerabilidad utilizando bases de datos como Exploit-DB, GitHub o searchsploit desde Kali. 
     
-    > AYUDA: Para esta práctica **te proporcionamos un exploit funcional y documentado que puedes [descargar]()**.
+    > AYUDA: Para esta práctica **te proporcionamos un exploit funcional y documentado que puedes [descargar](https://raw.githubusercontent.com/breatheco-de/kernel-exploit-dirtycow-project/refs/heads/main/assets/dirty.c)**.
 
 
 ### Paso 2: Descargar el exploit
