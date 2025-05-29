@@ -10,6 +10,10 @@
   },
   "preview": "https://github.com/breatheco-de/kernel-exploit-dirtycow-project/blob/main/assets/preview.png?raw=true",
   "repository": "https://github.com/breatheco-de/kernel-exploit-dirtycow-project",
+  "solution": {
+    "us": "https://github.com/breatheco-de/kernel-exploit-dirtycow-project/tree/solution/SOLUTION.md",
+    "es": "https://github.com/breatheco-de/kernel-exploit-dirtycow-project/tree/solution/SOLUTION.md"
+  },
   "duration": 2,
   "difficulty": "intermediate",
   "projectType": "tutorial",
