@@ -34,7 +34,13 @@ This type of exploitation is typical in advanced security audits and Red Team en
 
 * [Vulnerable Ubuntu machine with kernel `4.4.0-21-generic` (or similar unpatched)](https://storage.cloud.google.com/cybersecurity-machines/dirty-cow-lab.ova)
 * Access as a non-privileged user on the vulnerable machine (`student:password123`)
-* Kali Linux machine (Attacker)
+* Kali Linux machine **(Attacker)**. This is the machine where you will prepare the exploit, and it must have the following tools installed:
+
+    - **🔧 `Docker`:** We will use Docker to launch an Ubuntu 16.04 container and compile the exploit with the same libraries as the victim machine. This ensures compatibility and avoids errors due to modern compiler or `glibc` versions.
+
+    - **🔧 `g++`:** This is the C++ compiler. We will use it to compile the `dirty.cpp` exploit, which is written in this language. It allows us to generate an executable (`dirty`) from the source code.
+
+    - **🔧 `scp` (Secure Copy Protocol):** This is a tool for securely copying files between Linux systems. We will use it to transfer the compiled exploit from Kali to the victim machine.
 
 
 

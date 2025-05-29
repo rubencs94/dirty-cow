@@ -34,8 +34,13 @@ Este tipo de explotación es típica en auditorías de seguridad avanzada y en e
 
 * [Máquina Ubuntu vulnerable con kernel `4.4.0-21-generic` (o similar sin parchear)](https://storage.cloud.google.com/cybersecurity-machines/dirty-cow-lab.ova)
 * Acceso como usuario no privilegiado a la maquina vulnerable (`student:password123`)
-* Maquina kali linux (Atacante)
+* Maquina kali linux **(Atacante)**. Esta máquina es donde vas a realizar toda la preparación del exploit y debe contar con las siguientes herramientas:
 
+    - **🔧 `Docker`:** Usaremos Docker para lanzar un contenedor de Ubuntu 16.04 y compilar el exploit con las mismas librerías que usa la víctima. Esto garantiza compatibilidad y evita errores por versiones modernas de compiladores o `glibc`.
+
+    - **🔧 `g++`:** Es el compilador de C++. Lo usaremos para compilar el exploit `dirty.cpp`, que está escrito en este lenguaje. Nos permite generar un ejecutable (`dirty`) desde el código fuente.
+
+    - **🔧 `scp` (Secure Copy Protocol):** Es una herramienta para copiar archivos de forma segura entre sistemas Linux. La usaremos para transferir el exploit compilado desde Kali hacia la máquina víctima.
 
 
 > 🚨 Aviso Legal: Este repositorio contiene una versión limpia y comentada del exploit **Dirty Cow** (CVE-2016-5195), diseñada exclusivamente para fines **educativos**. Esta variante crea un nuevo usuario con privilegios de root explotando una condición de carrera en el subsistema de memoria del kernel de Linux. Este exploit es solo para **uso educativo**. Debe utilizarse en entornos **controlados y legales**, como laboratorios, máquinas virtuales de práctica o clases de ciberseguridad.
